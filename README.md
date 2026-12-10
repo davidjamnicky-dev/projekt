@@ -1,0 +1,1 @@
+# neco co jsem se naucil v hodine
