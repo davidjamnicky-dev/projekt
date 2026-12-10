@@ -1,0 +1,5 @@
+# Local OpenCode config (contains API tokens / secrets)
+opencode.json
+
+# Dependencies
+node_modules/
