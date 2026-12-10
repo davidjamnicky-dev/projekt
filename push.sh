@@ -27,5 +27,7 @@ else
 fi
 
 # 3) Push (token jen v jednorazove URL, ne ve configu)
-git push --force-with-lease "https://x-access-token:${TOKEN}@${REPO_URL}" HEAD:main
+PUSH_URL="https://x-access-token:${TOKEN}@${REPO_URL}"
+git fetch -q "$PUSH_URL" main
+git push "$PUSH_URL" HEAD:main
 echo "PUSH OK -> https://github.com/davidjamnicky-dev/projekt"
