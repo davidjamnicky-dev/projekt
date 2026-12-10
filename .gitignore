@@ -3,3 +3,6 @@ opencode.json
 
 # Dependencies
 node_modules/
+
+# Veleny git clone (neni soucast tohoto projektu)
+next.js/
